@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 数据与输出
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+reports/figures/*
+!reports/figures/.gitkeep
+
+# 模型权重
+*.h5
+*.pth
+*.pt
+
+# 环境与系统
+.env
+.DS_Store
