@@ -1,0 +1,6 @@
+model,key_hyperparams,cv_acc_mean,cv_acc_std,cv_f1_mean,cv_auc_mean,train_acc_mean,fit_time_mean_s,overfit_gap
+SVM,"probability=True, random_state=42",0.8174,0.0214,0.7447,0.8511,0.8455,0.0325,0.0281
+LogisticRegression,"max_iter=1000, random_state=42",0.802,0.0142,0.7301,0.8532,0.8044,0.0182,0.0024
+DecisionTree,"max_depth=5, random_state=42",0.802,0.0047,0.7138,0.8379,0.8648,0.0095,0.0628
+RandomForest,"n_estimators=200, random_state=42",0.8006,0.0171,0.7352,0.8628,0.9824,0.2441,0.1818
+KNN,,0.7978,0.0185,0.719,0.8401,0.8546,0.0075,0.0568
